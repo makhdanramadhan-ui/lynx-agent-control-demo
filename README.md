@@ -1,6 +1,6 @@
 # LyNx Agent Control (demo)
 
-Static demo of **LyNx Agent Control**, a dashboard for monitoring and controlling a fleet of automated AI agents (content campaigns, affiliate videos, trading, DEX scanning, research, internship digests and a bug-fixing worker).
+Static demo of **LyNx Agent Control**, a dashboard for monitoring and controlling a fleet of automated AI agents (content campaigns, affiliate videos, trading, DEX scanning, research, job-scraping digests and a bug-fixing worker).
 
 **Live demo: https://makhdanramadhan-ui.github.io/lynx-agent-control-demo/**
 
@@ -14,7 +14,7 @@ Static demo of **LyNx Agent Control**, a dashboard for monitoring and controllin
 - Campaign and affiliate media proof viewer with audit scores
 - Researcher daily report and "why this pick / why rejected" selection reasons
 - Bug tracker with worker job queue and fix history
-- Internship digest runs
+- JobScrapeAgent digest runs and filter configuration
 - Light and dark themes, responsive layout (mobile to desktop), hash routing
 
 ## Stack
